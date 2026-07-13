@@ -5,7 +5,7 @@
     "description" : "API de ejemplo para gestionar tareas. Usada como piloto para probar el pipeline de sincronización GitHub -> SwaggerHub.",
     "contact" : {
       "name" : "Equipo Piloto",
-      "email" : "piloto@evertecinc.com"
+      "email" : "piloto@test.com"
     },
     "version" : "1.0.0"
   },
